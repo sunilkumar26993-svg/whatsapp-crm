@@ -1,0 +1,6 @@
+2026/04/12-21:07:17.073 37c8 Reusing MANIFEST C:\Users\Sunil\whatsapp-crm\.wwebjs_auth\session\Default\Local Storage\leveldb/MANIFEST-000001
+2026/04/12-21:07:17.087 37c8 Recovering log #7
+2026/04/12-21:07:17.094 37c8 Reusing old log C:\Users\Sunil\whatsapp-crm\.wwebjs_auth\session\Default\Local Storage\leveldb/000007.log 
+2026/04/12-21:09:18.072 2f8c Level-0 table #11: started
+2026/04/12-21:09:18.081 2f8c Level-0 table #11: 17340 bytes OK
+2026/04/12-21:09:18.084 2f8c Delete type=0 #7

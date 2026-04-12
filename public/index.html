@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WhatsApp CRM</title>
+    <style>
+        body { font-family: Arial; display: flex; }
+        #left { width: 30%; border-right: 1px solid #ccc; padding: 10px; }
+        #right { width: 70%; padding: 10px; }
+        .contact { cursor: pointer; padding: 5px; border-bottom: 1px solid #eee; }
+        .contact:hover { background: #f0f0f0; }
+    </style>
+</head>
+<body>
+
+<div id="left">
+    <h3>📊 Analytics</h3>
+    <div id="analytics"></div>
+    <hr>
+
+    <h3>Contacts</h3>
+    <div id="contactList"></div>
+</div>
+
+<div id="right">
+    <h3>Chat</h3>
+    <div id="chatBox"></div>
+
+    <input id="msgInput" placeholder="Type message..." style="width:80%;" />
+    <button onclick="sendMessage()">Send</button>
+</div>
+
+<script>
+let currentContact = null;
+
+async function loadContacts() {
+    const res = await fetch('/contacts');
+    const contacts = await res.json();
+
+    const list = document.getElementById('contactList');
+    list.innerHTML = '';
+
+    contacts.forEach(c => {
+        const div = document.createElement('div');
+        div.className = 'contact';
+        div.innerText = c.name + " (" + c.number + ") " + (c.tags.includes('HOT') ? "🔥" : "");
+        div.onclick = () => showChat(c);
+        list.appendChild(div);
+    });
+}
+
+function showChat(contact) {
+    currentContact = contact;
+
+    const chatBox = document.getElementById('chatBox');
+    chatBox.innerHTML = '';
+
+    contact.messages.forEach(m => {
+        const p = document.createElement('p');
+        p.innerText = m.text;
+        chatBox.appendChild(p);
+    });
+}
+
+async function sendMessage() {
+    const input = document.getElementById('msgInput');
+
+    await fetch('/send', {
+        method: 'POST',
+        headers: {'Content-Type':'application/json'},
+        body: JSON.stringify({
+            number: currentContact.number,
+            message: input.value
+        })
+    });
+
+    input.value = '';
+    loadContacts();
+}
+
+async function loadAnalytics() {
+    const res = await fetch('/analytics');
+    const data = await res.json();
+
+    document.getElementById('analytics').innerHTML = `
+        Contacts: ${data.totalContacts}<br>
+        HOT Leads: ${data.hotLeads} 🔥<br>
+        Messages: ${data.totalMessages}
+    `;
+}
+
+loadContacts();
+loadAnalytics();
+</script>
+
+</body>
+</html>

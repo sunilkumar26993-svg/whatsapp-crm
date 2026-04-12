@@ -1,0 +1,58 @@
+2026/04/12-21:09:43.819 3a90 Reusing MANIFEST C:\Users\Sunil\whatsapp-crm\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/12-21:09:43.820 3a90 Recovering log #223
+2026/04/12-21:09:44.036 3a90 Reusing old log C:\Users\Sunil\whatsapp-crm\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000223.log 
+2026/04/12-21:11:35.834 4064 Level-0 table #230: started
+2026/04/12-21:11:35.888 4064 Level-0 table #230: 1176717 bytes OK
+2026/04/12-21:11:35.891 4064 Delete type=0 #223
+2026/04/12-21:12:42.125 3a90 Compacting 1@1 + 2@2 files
+2026/04/12-21:12:42.283 3a90 Generated table #231@1: 34759 keys, 2240010 bytes
+2026/04/12-21:12:42.367 3a90 Generated table #232@1: 29623 keys, 960911 bytes
+2026/04/12-21:12:42.368 3a90 Compacted 1@1 + 2@2 files => 3200921 bytes
+2026/04/12-21:12:42.368 3a90 compacted to: files[ 0 0 2 0 0 0 0 ]
+2026/04/12-21:12:42.369 3a90 Delete type=2 #226
+2026/04/12-21:12:42.369 3a90 Delete type=2 #227
+2026/04/12-21:12:42.370 3a90 Delete type=2 #230
+2026/04/12-21:29:24.442 3bcc Level-0 table #234: started
+2026/04/12-21:29:24.524 3bcc Level-0 table #234: 1698853 bytes OK
+2026/04/12-21:29:24.526 3bcc Delete type=0 #229
+2026/04/12-21:29:31.377 3bcc Compacting 1@1 + 2@2 files
+2026/04/12-21:29:31.554 3bcc Generated table #235@1: 32584 keys, 2197873 bytes
+2026/04/12-21:29:31.668 3bcc Generated table #236@1: 36649 keys, 1337727 bytes
+2026/04/12-21:29:31.668 3bcc Compacted 1@1 + 2@2 files => 3535600 bytes
+2026/04/12-21:29:31.669 3bcc compacted to: files[ 0 0 2 0 0 0 0 ]
+2026/04/12-21:29:31.670 3bcc Delete type=2 #231
+2026/04/12-21:29:31.670 3bcc Delete type=2 #232
+2026/04/12-21:29:31.670 3bcc Delete type=2 #234
+2026/04/12-21:32:32.412 3bcc Level-0 table #238: started
+2026/04/12-21:32:32.475 3bcc Level-0 table #238: 1812528 bytes OK
+2026/04/12-21:32:32.477 3bcc Delete type=0 #233
+2026/04/12-21:32:36.405 4064 Compacting 1@1 + 2@2 files
+2026/04/12-21:32:36.597 4064 Generated table #239@1: 32564 keys, 2207058 bytes
+2026/04/12-21:32:36.727 4064 Generated table #240@1: 40779 keys, 1651874 bytes
+2026/04/12-21:32:36.727 4064 Compacted 1@1 + 2@2 files => 3858932 bytes
+2026/04/12-21:32:36.728 4064 compacted to: files[ 0 0 2 0 0 0 0 ]
+2026/04/12-21:37:29.255 3bcc Level-0 table #242: started
+2026/04/12-21:37:29.344 3bcc Level-0 table #242: 1804478 bytes OK
+2026/04/12-21:37:29.347 3bcc Delete type=2 #235
+2026/04/12-21:37:29.348 3bcc Delete type=2 #236
+2026/04/12-21:37:29.348 3bcc Delete type=0 #237
+2026/04/12-21:37:29.348 3bcc Delete type=2 #238
+2026/04/12-21:37:40.681 3bcc Compacting 1@1 + 2@2 files
+2026/04/12-21:37:40.827 3bcc Generated table #243@1: 32551 keys, 2216802 bytes
+2026/04/12-21:37:40.973 3bcc Generated table #244@1: 44543 keys, 1966707 bytes
+2026/04/12-21:37:40.974 3bcc Compacted 1@1 + 2@2 files => 4183509 bytes
+2026/04/12-21:37:40.975 3bcc compacted to: files[ 0 0 2 0 0 0 0 ]
+2026/04/12-21:37:40.975 3bcc Delete type=2 #239
+2026/04/12-21:37:40.975 3bcc Delete type=2 #240
+2026/04/12-21:37:40.975 3bcc Delete type=2 #242
+2026/04/12-21:41:01.349 3bcc Level-0 table #246: started
+2026/04/12-21:41:01.441 3bcc Level-0 table #246: 1901162 bytes OK
+2026/04/12-21:41:01.443 3bcc Delete type=0 #241
+2026/04/12-21:41:04.640 3bcc Compacting 1@1 + 2@2 files
+2026/04/12-21:41:04.851 3bcc Generated table #247@1: 32715 keys, 2214110 bytes
+2026/04/12-21:41:05.200 3bcc Generated table #248@1: 46632 keys, 1647600 bytes
+2026/04/12-21:41:05.200 3bcc Compacted 1@1 + 2@2 files => 3861710 bytes
+2026/04/12-21:41:05.201 3bcc compacted to: files[ 0 0 2 0 0 0 0 ]
+2026/04/12-21:41:05.202 3bcc Delete type=2 #243
+2026/04/12-21:41:05.202 3bcc Delete type=2 #244
+2026/04/12-21:41:05.202 3bcc Delete type=2 #246
