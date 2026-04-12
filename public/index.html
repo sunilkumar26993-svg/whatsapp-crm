@@ -3,11 +3,12 @@
 <head>
     <title>WhatsApp CRM</title>
     <style>
-        body { font-family: Arial; display: flex; }
+        body { font-family: Arial; display: flex; margin: 0; }
         #left { width: 30%; border-right: 1px solid #ccc; padding: 10px; }
         #right { width: 70%; padding: 10px; }
-        .contact { cursor: pointer; padding: 5px; border-bottom: 1px solid #eee; }
+        .contact { cursor: pointer; padding: 8px; border-bottom: 1px solid #eee; }
         .contact:hover { background: #f0f0f0; }
+        #chatBox { height: 400px; overflow-y: auto; border: 1px solid #ccc; padding: 10px; }
     </style>
 </head>
 <body>
@@ -25,15 +26,19 @@
     <h3>Chat</h3>
     <div id="chatBox"></div>
 
+    <br>
     <input id="msgInput" placeholder="Type message..." style="width:80%;" />
     <button onclick="sendMessage()">Send</button>
 </div>
 
 <script>
+const BASE_URL = "https://pruning-aqua-appendix.ngrok-free.dev";
+
 let currentContact = null;
 
+// ===== LOAD CONTACTS =====
 async function loadContacts() {
-    const res = await fetch('/contacts');
+    const res = await fetch(BASE_URL + '/contacts');
     const contacts = await res.json();
 
     const list = document.getElementById('contactList');
@@ -48,6 +53,7 @@ async function loadContacts() {
     });
 }
 
+// ===== SHOW CHAT =====
 function showChat(contact) {
     currentContact = contact;
 
@@ -61,10 +67,16 @@ function showChat(contact) {
     });
 }
 
+// ===== SEND MESSAGE =====
 async function sendMessage() {
+    if (!currentContact) {
+        alert("Select contact first");
+        return;
+    }
+
     const input = document.getElementById('msgInput');
 
-    await fetch('/send', {
+    await fetch(BASE_URL + '/send', {
         method: 'POST',
         headers: {'Content-Type':'application/json'},
         body: JSON.stringify({
@@ -77,8 +89,9 @@ async function sendMessage() {
     loadContacts();
 }
 
+// ===== LOAD ANALYTICS =====
 async function loadAnalytics() {
-    const res = await fetch('/analytics');
+    const res = await fetch(BASE_URL + '/analytics');
     const data = await res.json();
 
     document.getElementById('analytics').innerHTML = `
@@ -88,6 +101,7 @@ async function loadAnalytics() {
     `;
 }
 
+// ===== INIT =====
 loadContacts();
 loadAnalytics();
 </script>
