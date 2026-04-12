@@ -1,3 +1,6 @@
-2026/04/12-21:09:42.564 34b0 Reusing MANIFEST C:\Users\Sunil\whatsapp-crm\.wwebjs_auth\session\Default\Local Storage\leveldb/MANIFEST-000001
-2026/04/12-21:09:42.578 34b0 Recovering log #10
-2026/04/12-21:09:42.584 34b0 Reusing old log C:\Users\Sunil\whatsapp-crm\.wwebjs_auth\session\Default\Local Storage\leveldb/000010.log 
+2026/04/12-23:20:46.723 2e14 Reusing MANIFEST C:\Users\Sunil\whatsapp-crm\.wwebjs_auth\session\Default\Local Storage\leveldb/MANIFEST-000001
+2026/04/12-23:20:46.734 2e14 Recovering log #10
+2026/04/12-23:20:46.738 2e14 Reusing old log C:\Users\Sunil\whatsapp-crm\.wwebjs_auth\session\Default\Local Storage\leveldb/000010.log 
+2026/04/12-23:26:36.246 35ac Level-0 table #12: started
+2026/04/12-23:26:36.269 35ac Level-0 table #12: 18065 bytes OK
+2026/04/12-23:26:36.274 35ac Delete type=0 #10

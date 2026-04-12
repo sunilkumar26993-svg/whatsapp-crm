@@ -17,7 +17,6 @@
     <h3>📊 Analytics</h3>
     <div id="analytics"></div>
     <hr>
-
     <h3>Contacts</h3>
     <div id="contactList"></div>
 </div>
@@ -25,7 +24,6 @@
 <div id="right">
     <h3>Chat</h3>
     <div id="chatBox"></div>
-
     <br>
     <input id="msgInput" placeholder="Type message..." style="width:80%;" />
     <button onclick="sendMessage()">Send</button>
@@ -36,7 +34,6 @@ const BASE_URL = "https://pruning-aqua-appendix.ngrok-free.dev";
 
 let currentContact = null;
 
-// ===== LOAD CONTACTS =====
 async function loadContacts() {
     const res = await fetch(BASE_URL + '/contacts');
     const contacts = await res.json();
@@ -47,16 +44,14 @@ async function loadContacts() {
     contacts.forEach(c => {
         const div = document.createElement('div');
         div.className = 'contact';
-        div.innerText = c.name + " (" + c.number + ") " + (c.tags.includes('HOT') ? "🔥" : "");
+        div.innerText = c.name + " (" + c.number + ")";
         div.onclick = () => showChat(c);
         list.appendChild(div);
     });
 }
 
-// ===== SHOW CHAT =====
 function showChat(contact) {
     currentContact = contact;
-
     const chatBox = document.getElementById('chatBox');
     chatBox.innerHTML = '';
 
@@ -67,12 +62,8 @@ function showChat(contact) {
     });
 }
 
-// ===== SEND MESSAGE =====
 async function sendMessage() {
-    if (!currentContact) {
-        alert("Select contact first");
-        return;
-    }
+    if (!currentContact) return alert("Select contact");
 
     const input = document.getElementById('msgInput');
 
@@ -89,19 +80,17 @@ async function sendMessage() {
     loadContacts();
 }
 
-// ===== LOAD ANALYTICS =====
 async function loadAnalytics() {
     const res = await fetch(BASE_URL + '/analytics');
     const data = await res.json();
 
     document.getElementById('analytics').innerHTML = `
         Contacts: ${data.totalContacts}<br>
-        HOT Leads: ${data.hotLeads} 🔥<br>
+        HOT Leads: ${data.hotLeads}<br>
         Messages: ${data.totalMessages}
     `;
 }
 
-// ===== INIT =====
 loadContacts();
 loadAnalytics();
 </script>

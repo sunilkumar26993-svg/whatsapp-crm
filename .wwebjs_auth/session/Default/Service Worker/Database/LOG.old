@@ -1,3 +1,2 @@
-2026/04/12-21:07:16.906 b80 Reusing MANIFEST C:\Users\Sunil\whatsapp-crm\.wwebjs_auth\session\Default\Service Worker\Database/MANIFEST-000001
-2026/04/12-21:07:16.907 b80 Recovering log #3
-2026/04/12-21:07:16.908 b80 Reusing old log C:\Users\Sunil\whatsapp-crm\.wwebjs_auth\session\Default\Service Worker\Database/000003.log 
+2026/04/12-23:18:48.679 3c78 Creating DB C:\Users\Sunil\whatsapp-crm\.wwebjs_auth\session\Default\Service Worker\Database since it was missing.
+2026/04/12-23:18:48.692 3c78 Reusing MANIFEST C:\Users\Sunil\whatsapp-crm\.wwebjs_auth\session\Default\Service Worker\Database/MANIFEST-000001
